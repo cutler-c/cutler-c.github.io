@@ -1,6 +1,25 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Cutler Cannon, MSc. A portfolio in medical botany, dermatology, research, and education."><title>Cutler Cannon, MSc | Medical botany & dermatology</title><link rel="stylesheet" href="style.css?v=portrait-accent"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Cutler Cannon, MSc. A portfolio in medical botany, dermatology, research, and education."><title>Cutler Cannon, MSc | Medical botany & dermatology</title><link rel="stylesheet" href="style.css?v=portrait-accent"><style id="portrait-layout">
+/* A visible keyline around the original photo; no mat or shadow. */
+.editorial-portrait,.about-aside .portrait {
+  border:3px solid var(--green,#34503b);
+  padding:5px;
+  background:var(--paper,#fbf8ed);
+}
+
+.editorial-hero {
+  grid-template-columns:minmax(0,620px) minmax(210px,315px);
+  column-gap:clamp(18px,2.6vw,34px);
+  justify-content:center;
+}
+.editorial-hero .editorial-portrait { justify-self:start; }
+.editorial-hero h1 { font-size:clamp(2.85rem,5.7vw,5rem); }
+@media(max-width:760px){.editorial-hero .desktop-break{display:none}}
+@media(max-width:640px){
+  .editorial-hero{grid-template-columns:minmax(0,1fr);row-gap:18px;justify-content:start;}
+}
+</style></head>
 <body class="front">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top wrap"><a class="identity" href="index.html"><span class="monogram" aria-hidden="true">CC</span><span>Cutler Cannon</span></a><nav aria-label="Main"><a href="#initiatives">Projects</a><a href="#selected-research">Research</a><a href="#mentorship">Mentorship</a><a href="about.html">About</a><a href="#connect">Connect</a></nav></header>
