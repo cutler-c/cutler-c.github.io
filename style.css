@@ -145,7 +145,7 @@ main>.related:last-child{margin-bottom:38px}
 @media(max-width:640px){.mentorship-ledger>div{grid-template-columns:minmax(0,1fr);row-gap:4px}}
 
 .org-group{margin:18px 0 21px}
-.cv-section .org-group h3{margin:0 0 9px;color:var(--ink);font-size:1.2rem;line-height:1.3;font-weight:650}
+.cv-section .org-group h3{margin:0 0 7px;color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.6;font-weight:630;letter-spacing:normal}
 .org-roles{list-style:none;margin:0 0 0 5px;padding:0 0 0 17px;border-left:1px solid #a8b49c}
 .org-roles li{position:relative;padding:0 0 12px}
 .org-roles li:last-child{padding-bottom:0}
