@@ -132,7 +132,7 @@ main>.related:last-child{margin-bottom:38px}
 .mentorship-ledger div+div{border-top:1px solid var(--line)}
 .mentorship-ledger dt{font-size:.89rem;font-weight:720}
 .mentorship-ledger dd{margin:0;font-size:.88rem;color:var(--muted)}
-.connect-box{background:#e5e9d9;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:13px}
+.connect-box{background:var(--sage-panel);padding:24px;display:flex;justify-content:space-between;align-items:center;gap:13px}
 .connect-box p:not(.eyebrow){margin:10px 0 0;color:var(--muted);font-size:.9rem;max-width:54ch}
 .connect-links{display:flex;gap:7px 17px;flex-wrap:wrap}
 @media(max-width:730px){.desktop-break{display:none}.editorial-hero{padding-block:43px 35px;gap:29px}.project{padding:14px}.landing-heading{align-items:start}}
@@ -218,4 +218,12 @@ main>.related:last-child{margin-bottom:38px}
   .about-aside > a { justify-self:start; }
   .about-story .about-copy p { line-height:1.65; }
   .about-links { gap:0 15px; }
+}
+
+/* Match the contact panel and the interior title bands. */
+:root { --sage-panel:#e5e9d9; }
+.page-intro {
+  background:var(--sage-panel);
+  margin-block:clamp(16px,2.2vw,28px);
+  padding:clamp(20px,3vw,38px) clamp(16px,3.2vw,40px);
 }
