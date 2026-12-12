@@ -252,6 +252,7 @@ main>.related:last-child{margin-bottom:38px}
     min-block-size:calc(var(--leaf-top) + var(--leaf-height) + 12px);
     padding-inline-end:calc(var(--leaf-size) + var(--leaf-right) + 22px);
   }
+  .page-intro--compact { min-block-size:clamp(12rem, calc(16vw + 3rem), 15rem); }
   .page-intro .lead { max-width:66ch; }
   .page-intro::after {
     content:""; position:absolute;
