@@ -239,3 +239,14 @@ main>.related:last-child{margin-bottom:38px}
   .page-intro.wrap { width:100%; padding-inline:16px; }
   .page-intro h1 { font-size:clamp(1.7rem,8.35vw,2.9rem); }
 }
+
+/* Faint botanical engraving in desktop title bands only. */
+@media (min-width:900px) {
+  .page-intro { position:relative; isolation:isolate; }
+  .page-intro::after {
+    content:""; position:absolute; inset-block:12px; inset-inline-end:clamp(24px,6vw,92px);
+    width:clamp(122px,15vw,190px); background:url("/sage-sprig.svg") right center / contain no-repeat;
+    opacity:.14; pointer-events:none; z-index:-1;
+  }
+}
+@media print { .page-intro::after { display:none; } }
