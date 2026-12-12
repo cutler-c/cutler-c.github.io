@@ -154,3 +154,6 @@ main>.related:last-child{margin-bottom:38px}
 .org-role-heading strong{font-size:.96rem}
 .org-role-dates{font-size:.81rem;color:var(--muted)}
 .org-roles p{font-size:.92rem;color:var(--muted);margin:2px 0 0}
+
+/* A single green keyline around the original photo. */
+.editorial-portrait img,.about-aside .portrait img{border:1px solid var(--green)}
