@@ -240,12 +240,22 @@ main>.related:last-child{margin-bottom:38px}
   .page-intro h1 { font-size:clamp(1.7rem,8.35vw,2.9rem); }
 }
 
-/* Faint botanical engraving in desktop title bands only. */
+/* Steady title bands and an anchored botanical sprig on desktop. */
 @media (min-width:900px) {
-  .page-intro { position:relative; isolation:isolate; }
+  html:has(body:not(.front)) { scrollbar-gutter:stable; }
+  .page-intro {
+    --leaf-size:clamp(122px,15vw,190px);
+    --leaf-right:clamp(24px,6vw,92px);
+    position:relative; isolation:isolate;
+    min-block-size:clamp(16.5rem,calc(13vw + 150px),20.25rem);
+    padding-inline-end:calc(var(--leaf-size) + var(--leaf-right) + 22px);
+  }
+  .page-intro .lead { max-width:66ch; }
   .page-intro::after {
-    content:""; position:absolute; inset-block:12px; inset-inline-end:clamp(24px,6vw,92px);
-    width:clamp(122px,15vw,190px); background:url("/sage-sprig.svg") right center / contain no-repeat;
+    content:""; position:absolute;
+    inset-block-start:clamp(20px,3vw,38px); inset-inline-end:var(--leaf-right);
+    width:var(--leaf-size); height:clamp(116px,13vw,164px);
+    background:url("/sage-sprig.svg") right top / contain no-repeat;
     opacity:.14; pointer-events:none; z-index:-1;
   }
 }
