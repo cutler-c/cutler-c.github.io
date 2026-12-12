@@ -264,3 +264,20 @@ main>.related:last-child{margin-bottom:38px}
   }
 }
 @media print { .page-intro::after { display:none; } }
+
+/* Keep focus-area labels balanced when an even single row cannot fit. */
+@media (max-width:500px) {
+  .field-strip {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:6px 8px;
+  }
+}
+
+/* Draw outbound arrows with the link color rather than platform emoji. */
+.external-mark {
+  display:inline-block;
+  inline-size:.76em;
+  block-size:.76em;
+  vertical-align:.02em;
+}
