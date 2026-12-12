@@ -10,7 +10,17 @@
 .cv-section .cv-degree{font:400 1rem/1.55 var(--sans);margin:0 0 3px}
 .cv-section .cv-edu-note{margin:0;color:var(--muted);font:400 .9rem/1.55 var(--sans)}
 .cv-section .org-roles p{margin-top:1px}
-@media(max-width:620px){.cv-section .cv-record-heading{grid-template-columns:1fr;row-gap:0}.cv-section .cv-date{text-align:left}}
+@media(max-width:640px){
+  .cv-section .cv-record-heading{grid-template-columns:minmax(0,1fr);row-gap:2px;margin-bottom:7px}
+  .cv-section .cv-date{justify-self:start;text-align:left;font-size:.79rem;line-height:1.4;white-space:normal;font-variant-numeric:tabular-nums}
+  .cv-section .cv-bullet+.cv-record-heading{margin-top:14px}
+  .cv-section .cv-school{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"school" "degree" "date" "note";row-gap:2px}
+  .cv-section .cv-school .cv-record-heading{display:contents}
+  .cv-school .cv-record-heading>div{grid-area:school}
+  .cv-section .cv-school .cv-degree{grid-area:degree;margin:0}
+  .cv-school .cv-date{grid-area:date}
+  .cv-section .cv-school .cv-edu-note{grid-area:note;margin-top:4px}
+}
 </style><link rel="canonical" href="https://cutlercannon.com/cv/"><script>if(location.pathname.endsWith('/index.html'))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash)</script><link rel="icon" href="/favicon.ico?v=sprig" type="image/x-icon"></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="top wrap"><a class="identity" href="/"><span class="monogram" aria-hidden="true">CC</span><span>Cutler Cannon</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/research/">Research</a><a href="/publications/">Publications</a><a href="/presentations/">Presentations</a><a href="/writing/">Writing</a><a href="/community/">Community</a><a href="/about/">About</a><a href="/cv/" aria-current="page">CV</a></nav></header>
