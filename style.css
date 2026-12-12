@@ -238,7 +238,7 @@ main>.related:last-child{margin-bottom:38px}
   /* Stretch the sage band while keeping its text on the shared 16px gutter. */
   .page-intro.wrap { width:100%; padding-inline:16px; }
   .page-intro h1 { font-size:clamp(1.7rem,8.35vw,2.9rem); }
-  .page-intro .lead { font-size:1rem; line-height:1.45; }
+  .page-intro .lead { font-size:.9375rem; line-height:1.45; }
 }
 
 /* Let title bands fit their content without moving or clipping the desktop sprig. */
