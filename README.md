@@ -1,13 +1,9 @@
 # Cutler Cannon portfolio
 
-A static, responsive site for GitHub Pages. No dependencies, analytics, hosted fonts, or build step.
+A static site for GitHub Pages, published from the root of the `main` branch. No build step, analytics, or external fonts.
 
-## Preview locally
+- `index.html` is the home page. Home sections use URLs such as `/#mentorship`.
+- Edit each detail page in its folder, for example `about/index.html` or `cv/index.html`. The old root-level page files (such as `about.html`) are redirects. Keep them in place so shared links continue to work.
+- `style.css`, `headshot.png`, and `favicon.ico` are shared assets.
 
-Extract the ZIP, then open `index.html` in a browser. Keep the pages, stylesheet, and headshot together. For a local server, run `python -m http.server 8000` from this folder and open http://localhost:8000.
-
-## Publish to GitHub Pages
-
-Review the text and public links before publishing. For a personal home page, use the repository named `YOUR-USERNAME.github.io`. If that repository already exists, check its contents and current publishing settings before making changes. Copy all HTML pages, `style.css`, `headshot.png`, and `.nojekyll` to the publishing source. In **Settings → Pages**, choose **Deploy from a branch**, then select the appropriate branch and root. See the [GitHub Pages quickstart](https://docs.github.com/en/pages/quickstart).
-
-The headshot is the user-provided original PNG. No unpublished projects, private records, or CV files are bundled.
+To preview the folder URLs locally, run `python -m http.server 8000` from the repository root and open http://localhost:8000/.
