@@ -183,7 +183,8 @@ main>.related:last-child{margin-bottom:38px}
   .hero-actions > a { display:inline-flex; align-items:center; min-height:44px; }
   .hero-actions .button { gap:10px; padding-inline:13px; }
   .hero-actions > a:not(.button) { column-gap:4px; }
-  .editorial-hero .editorial-portrait { max-width:clamp(165px,50vw,228px); margin-inline:auto; }
+  .editorial-hero .hero-text { grid-row:2; }
+  .editorial-hero .editorial-portrait { grid-row:1; max-width:clamp(165px,50vw,228px); margin-inline:0; }
 
   .field-strip { padding-block:10px; margin-bottom:5px; }
   .landing-section { padding-block:25px 28px; }
@@ -207,10 +208,10 @@ main>.related:last-child{margin-bottom:38px}
   .page-intro .lead { line-height:1.48; }
   .about-layout { gap:19px; padding-bottom:32px; }
   .about-aside {
-    display:grid; grid-template-columns:clamp(75px,25vw,135px) minmax(0,1fr);
-    column-gap:14px; align-items:start;
+    display:grid; grid-template-columns:minmax(0,1fr);
+    row-gap:12px; align-items:start;
   }
-  .about-aside .portrait { grid-row:1 / 3; width:100%; }
+  .about-aside .portrait { width:100%; max-width:clamp(180px,54vw,238px); }
   .credentials { min-width:0; margin:0; }
   .credentials div { padding:4px 0; }
   .credentials div:first-child { padding-top:0; }
