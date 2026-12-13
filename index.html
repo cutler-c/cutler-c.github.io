@@ -35,6 +35,14 @@
   line-height:1.35;
   border-bottom:1px solid currentColor;
 }
+</style><style id="hero-arrow-motion">
+@media (prefers-reduced-motion: no-preference) {
+  .hero-actions .hero-work-arrow { transition:transform 180ms ease-out; }
+  .hero-actions .button:focus-visible .hero-work-arrow { transform:translateY(3px); }
+}
+@media (prefers-reduced-motion: no-preference) and (hover:hover) and (pointer:fine) {
+  .hero-actions .button:hover .hero-work-arrow { transform:translateY(3px); }
+}
 </style><link rel="icon" href="/favicon.ico?v=sprig" type="image/x-icon"><link rel="canonical" href="https://cutlercannon.com/"><script>if(location.pathname.endsWith('/index.html'))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash)</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://cutlercannon.com/#website","url":"https://cutlercannon.com/","name":"Cutler Cannon, MSc"}</script>
 <meta name="google-site-verification" content="A28H8cSmyJ-b0LUapjlT6Av2qXvDBA2HIB0GEA9iXJk" />
@@ -45,7 +53,7 @@
 <main id="main">
 <section class="hero editorial-hero wrap" aria-labelledby="intro">
 <p class="eyebrow mobile-hero-eyebrow"><span></span> MEDICAL STUDENT · ETHNOBOTANIST</p>
-<div class="hero-text"><p class="eyebrow"><span></span> MEDICAL STUDENT · ETHNOBOTANIST</p><h1 id="intro"><span class="hero-title-line">From plant knowledge</span> <span class="hero-title-line">to <em>clinical evidence.</em></span></h1><p class="bio">I’m Cutler Cannon, a medical student at UTMB with an MSc in Ethnobotany. I’m interested in dermatology, immunology, natural products research, and bioethics. In my research and writing, I explore how traditional remedies are studied, what evidence tells us about their safety and effects, and how researchers credit the communities whose knowledge informs their work.</p><div class="hero-actions"><a class="button" href="/#initiatives">Explore my work <span aria-hidden="true">↓</span></a><a class="hero-about-link" href="/about/"><span class="hero-about-label">More about me <span aria-hidden="true">→</span></span></a></div></div>
+<div class="hero-text"><p class="eyebrow"><span></span> MEDICAL STUDENT · ETHNOBOTANIST</p><h1 id="intro"><span class="hero-title-line">From plant knowledge</span> <span class="hero-title-line">to <em>clinical evidence.</em></span></h1><p class="bio">I’m Cutler Cannon, a medical student at UTMB with an MSc in Ethnobotany. I’m interested in dermatology, immunology, natural products research, and bioethics. In my research and writing, I explore how traditional remedies are studied, what evidence tells us about their safety and effects, and how researchers credit the communities whose knowledge informs their work.</p><div class="hero-actions"><a class="button" href="/#initiatives">Explore my work <span class="hero-work-arrow" aria-hidden="true">↓</span></a><a class="hero-about-link" href="/about/"><span class="hero-about-label">More about me <span aria-hidden="true">→</span></span></a></div></div>
 <figure class="editorial-portrait"><img src="/headshot.png" alt="Cutler Cannon in a navy suit" width="1122" height="1402" fetchpriority="high"></figure>
 </section>
 <div class="field-strip wrap" aria-label="Areas of focus"><span>Medical botany</span><span>Dermatology</span><span>Ethnobotany</span><span>Clinical research</span></div>
