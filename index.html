@@ -43,6 +43,13 @@
 @media (prefers-reduced-motion: no-preference) and (hover:hover) and (pointer:fine) {
   .hero-actions .button:hover .hero-work-arrow { transform:translateY(3px); }
 }
+</style><style id="contact-icon-motion">
+.connect-links .contact-icon { width:.85em; height:.85em; margin-inline-start:.25em; vertical-align:-.1em; flex:none; }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes contact-icon-float { 50% { transform:translateY(-3px); } }
+  #connect.contact-in-view .contact-icon { animation:contact-icon-float 2s ease-in-out 2; }
+  #connect.contact-in-view .contact-icon-later { animation-delay:.45s; }
+}
 </style><link rel="icon" href="/favicon.ico?v=sprig" type="image/x-icon"><link rel="canonical" href="https://cutlercannon.com/"><script>if(location.pathname.endsWith('/index.html'))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash)</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://cutlercannon.com/#website","url":"https://cutlercannon.com/","name":"Cutler Cannon, MSc"}</script>
 <meta name="google-site-verification" content="A28H8cSmyJ-b0LUapjlT6Av2qXvDBA2HIB0GEA9iXJk" />
@@ -79,7 +86,17 @@
 <header class="landing-heading"><div><p class="eyebrow">03 / MENTORSHIP</p><h2 id="mentorship-heading">Helping others find their path</h2></div></header>
 <dl class="mentorship-ledger"><div><dt>Cannon Academy</dt><dd>I advise students throughout high school, helping them explore their interests in and out of the classroom and find colleges where they can take those interests further.</dd><dd><a href="https://www.cannonacademy.org/" target="_blank" rel="noopener">Visit <svg class="external-mark" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div><div><dt>FirstGen MD</dt><dd>I mentor first-generation premedical students as they prepare for the MCAT, apply to medical school, and practice for interviews.</dd><dd><a href="https://sites.google.com/view/firstgenmdmentoring/home" target="_blank" rel="noopener" aria-label="Visit FirstGen MD">Visit <svg class="external-mark" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div><div><dt>UTMB Office of Admissions</dt><dd>I interview medical school applicants and serve as a student ambassador.</dd><dd><a href="https://www.utmb.edu/som/admissions-information/recruitment/student-ambassador-program" target="_blank" rel="noopener">See program <svg class="external-mark" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div></dl>
 </section>
-<section class="landing-section wrap" id="connect" aria-labelledby="connect-heading"><div class="connect-box"><div><p class="eyebrow">04 / CONTACT</p><h2 id="connect-heading">Let’s connect</h2><p>I’d like to hear from you if you’re working on skin health, medicinal plants, or the history of their use.</p></div><div class="connect-links"><a href="mailto:cucannon@utmb.edu">cucannon@utmb.edu</a><a href="https://www.linkedin.com/in/cutlercannon" target="_blank" rel="noopener">LinkedIn <svg class="external-mark" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/cv/">Full CV →</a></div></div></section>
+<section class="landing-section wrap" id="connect" aria-labelledby="connect-heading"><div class="connect-box"><div><p class="eyebrow">04 / CONTACT</p><h2 id="connect-heading">Let’s connect</h2><p>I’d like to hear from you if you’re working on skin health, medicinal plants, or the history of their use.</p></div><div class="connect-links"><a href="mailto:cucannon@utmb.edu">cucannon@utmb.edu <svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><rect x="1.35" y="2.6" width="9.3" height="6.8" rx="1"/><path d="m1.7 3.4 4.3 3.2 4.3-3.2"/></svg></a><a href="https://www.linkedin.com/in/cutlercannon" target="_blank" rel="noopener">LinkedIn <svg class="external-mark contact-icon contact-icon-later" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/cv/">Full CV →</a></div></div></section>
 </main>
 <footer class="wrap"><p>Cutler Cannon, MSc</p><a href="/#main">Back to top ↑</a></footer>
+<script>
+(() => {
+  const section = document.querySelector('#connect .connect-links');
+  if (!section || !('IntersectionObserver' in window)) return;
+  const observer = new IntersectionObserver(([entry]) => {
+    section.closest('#connect').classList.toggle('contact-in-view', entry.isIntersecting);
+  }, { threshold: .5 });
+  observer.observe(section);
+})();
+</script>
 </body></html>
