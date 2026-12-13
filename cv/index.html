@@ -25,6 +25,18 @@
 .cv-section .cv-skill-row strong{font-weight:630}
 .cv-section .cv-details{margin:0 0 7px;padding-inline-start:1.7em;list-style:disc outside;color:var(--muted)}
 .cv-section .cv-details li+li{margin-top:7px}
+/* Tighten the CV hierarchy on phones without changing the desktop layout. */
+@media (max-width:640px) {
+  .cv-section {padding-block:19px 21px;font-size:.9375rem;line-height:1.55}
+  .cv-section h2 {font-size:clamp(1.35rem,5.9vw,1.55rem);margin-bottom:12px}
+  .cv-section h3 {font-size:1.0625rem;line-height:1.35}
+  .cv-section .cv-title,.cv-section .org-group h3,.cv-section .cv-degree {font-size:.9375rem;line-height:1.5}
+  .cv-section .cv-record-heading {margin-bottom:5px}
+  .cv-section .cv-details,.cv-section .cv-list {padding-inline-start:1.25em}
+  .cv-section .cv-details li+li {margin-top:4px}
+  .cv-section .cv-list li {padding-left:.15em;margin-bottom:7px}
+  .cv-content>.related>a {display:inline-flex;align-items:center;min-height:44px}
+}
 </style><link rel="canonical" href="https://cutlercannon.com/cv/"><script>if(location.pathname.endsWith('/index.html'))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash)</script><link rel="icon" href="/favicon.ico?v=sprig" type="image/x-icon"></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="top wrap"><a class="identity" href="/"><span class="monogram" aria-hidden="true">CC</span><span>Cutler Cannon</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/research/">Research</a><a href="/publications/">Publications</a><a href="/presentations/">Presentations</a><a href="/community/">Community</a><a href="/about/">About</a><a href="/cv/" aria-current="page">CV</a></nav></header>
