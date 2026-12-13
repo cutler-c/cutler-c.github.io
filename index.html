@@ -51,6 +51,11 @@
 #connect .contact-link:hover .contact-label, #connect .contact-link:focus-visible .contact-label { text-decoration:underline; }
 #connect .contact-icon { display:grid; place-items:center; width:44px; height:44px; background:var(--paper,#fbf8ed); color:var(--green,#34503b); border:1px solid currentColor; border-radius:8px; }
 #connect .contact-icon svg { width:24px; height:24px; }
+@media (min-width:1100px) {
+  #connect .connect-box { column-gap:16px; }
+  #connect .connect-links { grid-template-columns:repeat(4, 5rem); gap:8px; }
+  #connect .contact-copy p:not(.eyebrow) { max-width:none; font-size:clamp(.81rem, 1.1vw, .86rem); text-wrap:wrap; }
+}
 @media (max-width:640px) {
   #connect .connect-box { gap:8px 10px; padding:13px 14px; }
   #connect .connect-links { grid-template-columns:repeat(4, 3.8rem); gap:4px; }
