@@ -283,7 +283,7 @@ main>.related:last-child{margin-bottom:38px}
 }
 
 /* Keep the compact home navigation from leaving one link on a line by itself. */
-@media (max-width:360px) {
+@media (max-width:374px) {
   .front .top nav {
     display:grid;
     grid-template-columns:repeat(3,minmax(0,1fr));
