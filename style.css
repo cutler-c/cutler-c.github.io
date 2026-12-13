@@ -281,3 +281,13 @@ main>.related:last-child{margin-bottom:38px}
   block-size:.76em;
   vertical-align:.02em;
 }
+
+/* Keep the compact home navigation from leaving one link on a line by itself. */
+@media (max-width:360px) {
+  .front .top nav {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    column-gap:10px;
+  }
+  .front .top nav a { width:100%; }
+}
