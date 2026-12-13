@@ -29,8 +29,6 @@
   .editorial-hero .hero-text > .eyebrow { display:none; }
 }
 .hero-actions > a.hero-about-link { text-decoration:none; }
-.hero-text > .hero-cv-link { display:inline-flex; align-items:center; margin-top:9px; font-size:.83rem; font-weight:650; text-underline-offset:3px; }
-@media(max-width:640px){.hero-text > .hero-cv-link { margin-top:0; min-height:44px; }}
 .hero-about-label {
   display:inline-block;
   white-space:nowrap;
@@ -48,22 +46,22 @@
 </style><style id="contact-icon-motion">
 #connect .connect-box { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:10px 24px; padding:15px 22px; }
 #connect .contact-copy p:not(.eyebrow) { margin-top:5px; max-width:none; }
-#connect .connect-links { display:flex; flex-wrap:nowrap; gap:16px; margin:0; }
+#connect .connect-links { display:grid; grid-template-columns:repeat(4, 5rem); gap:8px; margin:0; }
 #connect .contact-link { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; min-width:54px; text-decoration:none; line-height:1.2; }
 #connect .contact-link:hover .contact-label, #connect .contact-link:focus-visible .contact-label { text-decoration:underline; }
 #connect .contact-icon { display:grid; place-items:center; width:44px; height:44px; background:var(--paper,#fbf8ed); color:var(--green,#34503b); border:1px solid currentColor; border-radius:8px; }
 #connect .contact-icon svg { width:24px; height:24px; }
 @media (max-width:640px) {
   #connect .connect-box { gap:8px 10px; padding:13px 14px; }
-  #connect .connect-links { gap:6px; }
-  #connect .contact-link { min-width:44px; font-size:.69rem; }
+  #connect .connect-links { grid-template-columns:repeat(4, 3.8rem); gap:4px; }
+  #connect .contact-link { min-width:0; font-size:clamp(.62rem, 2.7vw, .69rem); }
   #connect .contact-icon { width:36px; height:36px; }
   #connect .contact-icon svg { width:20px; height:20px; }
   #connect .contact-copy p:not(.eyebrow) { font-size:.85rem; line-height:1.45; }
 }
 @media (max-width:560px) {
   #connect .connect-box { grid-template-columns:minmax(0,1fr); gap:11px; }
-  #connect .connect-links { gap:12px; }
+  #connect .connect-links { width:100%; max-width:20rem; grid-template-columns:repeat(4, minmax(0,1fr)); gap:4px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   @keyframes contact-icon-float { 50% { transform:translateY(-3px); } }
@@ -78,11 +76,11 @@
 </head>
 <body class="front">
 <a class="skip" href="/#main">Skip to content</a>
-<header class="top wrap"><a class="identity" href="/"><span class="monogram" aria-hidden="true">CC</span><span>Cutler Cannon</span></a><nav aria-label="Main"><a href="/#initiatives">Projects</a><a href="/#selected-research">Research</a><a href="/#mentorship">Mentorship</a><a href="/about/">About</a><a href="/#connect">Connect</a></nav></header>
+<header class="top wrap"><a class="identity" href="/"><span class="monogram" aria-hidden="true">CC</span><span>Cutler Cannon</span></a><nav aria-label="Main"><a href="/#initiatives">Projects</a><a href="/#selected-research">Research</a><a href="/#mentorship">Mentorship</a><a href="/about/">About</a><a href="/cv/">CV</a><a href="/#connect">Connect</a></nav></header>
 <main id="main">
 <section class="hero editorial-hero wrap" aria-labelledby="intro">
 <p class="eyebrow mobile-hero-eyebrow"><span></span> MEDICAL STUDENT · ETHNOBOTANIST</p>
-<div class="hero-text"><p class="eyebrow"><span></span> MEDICAL STUDENT · ETHNOBOTANIST</p><h1 id="intro"><span class="hero-title-line">From plant knowledge</span> <span class="hero-title-line">to <em>clinical evidence.</em></span></h1><p class="bio">I’m Cutler Cannon, a medical student at UTMB with an MSc in Ethnobotany. I’m interested in dermatology, immunology, natural products research, and bioethics. In my research and writing, I explore how traditional remedies are studied, what evidence tells us about their safety and effects, and how researchers credit the communities whose knowledge informs their work.</p><div class="hero-actions"><a class="button" href="/#initiatives">Explore my work <span class="hero-work-arrow" aria-hidden="true">↓</span></a><a class="hero-about-link" href="/about/"><span class="hero-about-label">More about me <span aria-hidden="true">→</span></span></a></div><a class="hero-cv-link" href="/cv/">View CV <span aria-hidden="true">&nbsp;→</span></a></div>
+<div class="hero-text"><p class="eyebrow"><span></span> MEDICAL STUDENT · ETHNOBOTANIST</p><h1 id="intro"><span class="hero-title-line">From plant knowledge</span> <span class="hero-title-line">to <em>clinical evidence.</em></span></h1><p class="bio">I’m Cutler Cannon, a medical student at UTMB with an MSc in Ethnobotany. I’m interested in dermatology, immunology, natural products research, and bioethics. In my research and writing, I explore how traditional remedies are studied, what evidence tells us about their safety and effects, and how researchers credit the communities whose knowledge informs their work.</p><div class="hero-actions"><a class="button" href="/#initiatives">Explore my work <span class="hero-work-arrow" aria-hidden="true">↓</span></a><a class="hero-about-link" href="/about/"><span class="hero-about-label">More about me <span aria-hidden="true">→</span></span></a></div></div>
 <figure class="editorial-portrait"><img src="/headshot.png" alt="Cutler Cannon in a navy suit" width="1122" height="1402" fetchpriority="high"></figure>
 </section>
 <div class="field-strip wrap" aria-label="Areas of focus"><span>Medical botany</span><span>Dermatology</span><span>Ethnobotany</span><span>Clinical research</span></div>
