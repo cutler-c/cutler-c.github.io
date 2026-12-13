@@ -98,22 +98,21 @@
 #mentorship-heading { position: relative; }
 .mentorship-sparks {
   position: absolute;
-  inline-size: .44em;
-  block-size: .44em;
-  inset-inline-start: -.29em;
-  inset-block-start: -.13em;
-  color: #668269;
+  inline-size: clamp(17px, .65em, 25px);
+  block-size: clamp(17px, .65em, 25px);
+  inset-inline-start: -.34em;
+  inset-block-start: -.34em;
+  color: var(--green);
   opacity: 0;
   pointer-events: none;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .mentorship-sparks.is-sparking { animation: mentorship-spark 660ms ease-out; }
+  .mentorship-sparks.is-sparking { animation: mentorship-spark 880ms ease-out; }
 }
 @keyframes mentorship-spark {
-  0% { opacity: 0; transform: translate(2px, 2px); }
-  32% { opacity: 1; transform: translate(0, 0); }
-  62% { opacity: .9; }
-  100% { opacity: 0; transform: translate(-2px, -2px); }
+  0% { opacity: 0; transform: translate(-3px, -3px); }
+  25%, 68% { opacity: 1; transform: translate(0, 0); }
+  100% { opacity: 0; transform: translate(0, 0); }
 }
 </style>
 </head>
@@ -146,7 +145,7 @@
 </div><div class="related"><a href="/research/">My research questions →</a><a href="/presentations/">Talks, posters, and awards →</a></div>
 </section>
 <section class="landing-section wrap" id="mentorship" aria-labelledby="mentorship-heading">
-<header class="landing-heading"><div><p class="eyebrow">03 / MENTORSHIP</p><h2 id="mentorship-heading"><svg class="mentorship-sparks" aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path d="M2 17h6M6 7l4 4m5-9v6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>Helping others find their path</h2></div></header>
+<header class="landing-heading"><div><p class="eyebrow">03 / MENTORSHIP</p><h2 id="mentorship-heading"><svg class="mentorship-sparks" aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path d="M3 3l11 11m-7 0h7V7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Helping others find their path</h2></div></header>
 <dl class="mentorship-ledger"><div><dt>Cannon Academy</dt><dd>I advise students throughout high school, helping them explore their interests in and out of the classroom and find colleges where they can take those interests further.</dd><dd><a href="https://www.cannonacademy.org/" target="_blank" rel="noopener">Visit <svg class="external-mark" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div><div><dt>FirstGen MD</dt><dd>I mentor first-generation premedical students as they prepare for the MCAT, apply to medical school, and practice for interviews.</dd><dd><a href="https://sites.google.com/view/firstgenmdmentoring/home" target="_blank" rel="noopener" aria-label="Visit FirstGen MD">Visit <svg class="external-mark" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div><div><dt>UTMB Office of Admissions</dt><dd>I interview medical school applicants and serve as a student ambassador.</dd><dd><a href="https://www.utmb.edu/som/admissions-information/recruitment/student-ambassador-program" target="_blank" rel="noopener">See program <svg class="external-mark" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div></dl>
 </section>
 <section class="landing-section wrap" id="connect" aria-labelledby="connect-heading">
