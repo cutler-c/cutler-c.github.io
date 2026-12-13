@@ -94,6 +94,28 @@
 </style><link rel="icon" href="/favicon.ico?v=sprig" type="image/x-icon"><link rel="canonical" href="https://cutlercannon.com/"><script>if(location.pathname.endsWith('/index.html'))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash)</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://cutlercannon.com/#website","url":"https://cutlercannon.com/","name":"Cutler Cannon, MSc"}</script>
 <meta name="google-site-verification" content="A28H8cSmyJ-b0LUapjlT6Av2qXvDBA2HIB0GEA9iXJk" />
+<style id="mentorship-cue">
+#mentorship-heading { position: relative; }
+.mentorship-sparks {
+  position: absolute;
+  inline-size: .44em;
+  block-size: .44em;
+  inset-inline-start: -.29em;
+  inset-block-start: -.13em;
+  color: #668269;
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mentorship-sparks.is-sparking { animation: mentorship-spark 660ms ease-out; }
+}
+@keyframes mentorship-spark {
+  0% { opacity: 0; transform: translate(2px, 2px); }
+  32% { opacity: 1; transform: translate(0, 0); }
+  62% { opacity: .9; }
+  100% { opacity: 0; transform: translate(-2px, -2px); }
+}
+</style>
 </head>
 <body class="front">
 <a class="skip" href="/#main">Skip to content</a>
@@ -124,7 +146,7 @@
 </div><div class="related"><a href="/research/">My research questions →</a><a href="/presentations/">Talks, posters, and awards →</a></div>
 </section>
 <section class="landing-section wrap" id="mentorship" aria-labelledby="mentorship-heading">
-<header class="landing-heading"><div><p class="eyebrow">03 / MENTORSHIP</p><h2 id="mentorship-heading">Helping others find their path</h2></div></header>
+<header class="landing-heading"><div><p class="eyebrow">03 / MENTORSHIP</p><h2 id="mentorship-heading"><svg class="mentorship-sparks" aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path d="M2 17h6M6 7l4 4m5-9v6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>Helping others find their path</h2></div></header>
 <dl class="mentorship-ledger"><div><dt>Cannon Academy</dt><dd>I advise students throughout high school, helping them explore their interests in and out of the classroom and find colleges where they can take those interests further.</dd><dd><a href="https://www.cannonacademy.org/" target="_blank" rel="noopener">Visit <svg class="external-mark" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div><div><dt>FirstGen MD</dt><dd>I mentor first-generation premedical students as they prepare for the MCAT, apply to medical school, and practice for interviews.</dd><dd><a href="https://sites.google.com/view/firstgenmdmentoring/home" target="_blank" rel="noopener" aria-label="Visit FirstGen MD">Visit <svg class="external-mark" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div><div><dt>UTMB Office of Admissions</dt><dd>I interview medical school applicants and serve as a student ambassador.</dd><dd><a href="https://www.utmb.edu/som/admissions-information/recruitment/student-ambassador-program" target="_blank" rel="noopener">See program <svg class="external-mark" aria-hidden="true" focusable="false" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div></dl>
 </section>
 <section class="landing-section wrap" id="connect" aria-labelledby="connect-heading">
@@ -148,6 +170,49 @@
     section.closest('#connect').classList.toggle('contact-in-view', entry.isIntersecting);
   }, { threshold: .5 });
   observer.observe(section);
+})();
+</script>
+<script>
+(() => {
+  const link = document.querySelector('.top nav a[href="/#mentorship"]');
+  const spark = document.querySelector('.mentorship-sparks');
+  if (!link || !spark) return;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let stopPending = () => {};
+
+  link.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey ||
+        event.ctrlKey || event.shiftKey || event.altKey || reduced.matches ||
+        location.pathname !== link.pathname) return;
+    stopPending();
+    spark.classList.remove('is-sparking');
+    let settleTimer;
+    let expiryTimer;
+
+    function cleanup() {
+      clearTimeout(settleTimer);
+      clearTimeout(expiryTimer);
+      window.removeEventListener('scroll', waitForStillness);
+      stopPending = () => {};
+    }
+    function play() {
+      cleanup();
+      const bounds = spark.getBoundingClientRect();
+      if (reduced.matches || location.hash !== link.hash ||
+          bounds.top < 0 || bounds.bottom > window.innerHeight) return;
+      spark.classList.add('is-sparking');
+    }
+    function waitForStillness() {
+      clearTimeout(settleTimer);
+      settleTimer = setTimeout(play, 110);
+    }
+
+    stopPending = cleanup;
+    window.addEventListener('scroll', waitForStillness, { passive: true });
+    expiryTimer = setTimeout(cleanup, 2500);
+    waitForStillness();
+  });
+  spark.addEventListener('animationend', () => spark.classList.remove('is-sparking'));
 })();
 </script>
 </body></html>
