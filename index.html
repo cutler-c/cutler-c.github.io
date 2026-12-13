@@ -46,7 +46,7 @@
 </style><style id="contact-icon-motion">
 #connect .connect-box { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:10px 24px; padding:15px 22px; }
 #connect .contact-copy p:not(.eyebrow) { margin-top:5px; max-width:none; }
-#connect .connect-links { display:grid; grid-template-columns:repeat(4, 5rem); gap:8px; margin:0; }
+#connect .connect-links { display:grid; grid-template-columns:repeat(4, 5.25rem); gap:10px; margin:0; }
 #connect .contact-link { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; min-width:54px; text-decoration:none; line-height:1.2; }
 #connect .contact-link:hover .contact-label, #connect .contact-link:focus-visible .contact-label { text-decoration:underline; }
 #connect .contact-icon { display:grid; place-items:center; width:44px; height:44px; background:var(--paper,#fbf8ed); color:var(--green,#34503b); border:1px solid currentColor; border-radius:8px; }
@@ -59,9 +59,9 @@
   #connect .contact-icon svg { width:20px; height:20px; }
   #connect .contact-copy p:not(.eyebrow) { font-size:.85rem; line-height:1.45; }
 }
-@media (max-width:560px) {
+@media (max-width:700px) {
   #connect .connect-box { grid-template-columns:minmax(0,1fr); gap:11px; }
-  #connect .connect-links { width:100%; max-width:20rem; grid-template-columns:repeat(4, minmax(0,1fr)); gap:4px; }
+  #connect .connect-links { width:100%; max-width:23rem; grid-template-columns:repeat(4, minmax(0,1fr)); gap:4px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   @keyframes contact-icon-float { 50% { transform:translateY(-3px); } }
