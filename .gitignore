@@ -1,0 +1,5 @@
+# Keep local configuration and credentials out of the public repository.
+.env
+.env.*
+.env_*
+.env-*
