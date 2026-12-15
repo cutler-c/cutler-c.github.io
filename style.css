@@ -291,3 +291,6 @@ main>.related:last-child{margin-bottom:38px}
   }
   .front .top nav a { width:100%; }
 }
+
+/* Keep citation and poster labels together with their arrows. */
+.scholarly-link { white-space:nowrap; }
